@@ -164,7 +164,9 @@ void march(vec3 dir, float from, float to, vec2 layer, float steps, float jitter
 
 void main() {
     float dist = sceneDistance(texCoord);
-    vec3 dir = normalize(unproject(InvViewProjMat, texCoord, 0.5, DepthMode.y > 0.5));
+    vec3 nearPoint = unproject(InvViewProjMat, texCoord, 0.5, DepthMode.y > 0.5);
+    vec3 farPoint = unproject(InvViewProjMat, texCoord, mix(0.5, DepthMode.x, 0.5), DepthMode.y > 0.5);
+    vec3 dir = normalize(farPoint - nearPoint);
     float jitter = fract(52.9829189 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));
 
     float cosSun = dot(dir, Sun.xyz);
