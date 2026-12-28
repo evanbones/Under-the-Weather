@@ -5,11 +5,19 @@
 
 Under the Weather adds new atmospheric weather types, ground fog, morning mist, and tree leaves now frost over in the snow!
 
+![Fog filling a river valley at sunrise](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/sunrise_fog.png)
+
 ## Clouds
 
 * Skies can be clear, mostly clear, partly cloudy, and cloudy, and cloud over before it rains.
 * Cloudy skies dim the sunlight and hide the sun, even without rain.
 * Clouds fade smoothly from one state to the next.
+
+![A mostly clear sky with a few small clouds](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/mostly_clear.png)
+
+![A partly cloudy sky](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/partly_cloudy.png)
+
+![A cloudy sky dimming the sunlight](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/cloudy.png)
 
 ## Fog
 
@@ -17,10 +25,20 @@ Under the Weather adds new atmospheric weather types, ground fog, morning mist, 
 * Mist hangs over valleys on some mornings, and always after a rainy night.
 * The fog appearance changes with the biome.
 
+![Fog settled in the low ground below a cliff](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/fog.png)
+
+![Morning mist hanging over a river at sunrise](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/morning_mist.png)
+
+![Pale forest fog meeting green swamp fog](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/swamp_fog.png)
+
 ## Frosted leaves
 
 Leaves slowly turn white while snow falls on them, and green again once it stops. The
 `under_the_weather:whitens_in_snowfall` block tag determines which leaves can frost over.
+
+![Snow falling on a snowy taiga as the leaves turn white](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/snowfall.png)
+
+![Spruce trees with frosted leaves after a snowfall](https://raw.githubusercontent.com/evanbones/Under-the-Weather/stonecutter/images/frosted_leaves.png)
 
 ## Commands
 
