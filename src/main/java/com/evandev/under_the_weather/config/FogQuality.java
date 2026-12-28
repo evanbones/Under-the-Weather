@@ -1,0 +1,25 @@
+package com.evandev.under_the_weather.config;
+
+public enum FogQuality {
+    OFF(0, 0, 0, 0),
+    SIMPLE(0, 0, 0, 0),
+    LOW(12, 8, 160, 360),
+    MEDIUM(20, 14, 224, 540),
+    HIGH(32, 24, 320, 720);
+
+    public final int steps;
+    public final int farSteps;
+    public final float distance;
+    public final int maxLines;
+
+    FogQuality(int steps, int farSteps, float distance, int maxLines) {
+        this.steps = steps;
+        this.farSteps = farSteps;
+        this.distance = distance;
+        this.maxLines = maxLines;
+    }
+
+    public boolean volumetric() {
+        return steps > 0;
+    }
+}
